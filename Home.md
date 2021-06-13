@@ -1,1 +1,1 @@
-Welcome to the HappyHouse_Vue wiki!
+![image](https://user-images.githubusercontent.com/56239516/121803872-707b3380-cc7e-11eb-9907-13be2375b4bf.png)
