@@ -1,5 +1,3 @@
-## Usecase Diagram
-
 ![image](https://user-images.githubusercontent.com/56239516/121802876-b2ee4180-cc79-11eb-897a-8751260c4f4b.png)
 
 > HappyHouse Main 관리 Usecase
