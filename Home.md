@@ -1,1 +1,1 @@
-![image](https://user-images.githubusercontent.com/56239516/121803872-707b3380-cc7e-11eb-9907-13be2375b4bf.png)
+![상장](https://user-images.githubusercontent.com/56239516/124062351-8ef97100-da6b-11eb-8028-3869a49ddc5f.jpg)
